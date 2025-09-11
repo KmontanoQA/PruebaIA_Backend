@@ -1,4 +1,4 @@
-using Microsoft.EntityFrameworkCore;
+﻿using Microsoft.EntityFrameworkCore;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.IdentityModel.Tokens;
 using System.Text;
@@ -40,11 +40,18 @@ builder.Services.AddCors(options =>
 {
     options.AddPolicy("VFPClientPolicy", policy =>
     {
-        policy.WithOrigins("http://localhost:8080", "http://127.0.0.1:8080", "http://localhost:3000", "http://localhost:5000")
+        policy.WithOrigins(
+                "http://localhost:8080", 
+                "http://127.0.0.1:8080", 
+                "http://localhost:3000", 
+                "http://localhost:5000",
+                "https://localhost:7034",  // ← Agregar tu frontend HTTPS
+                "http://localhost:7034"   // ← También HTTP por si acaso
+              )
               .AllowAnyMethod()
               .AllowAnyHeader()
               .AllowCredentials()
-              .WithExposedHeaders("X-Total-Count"); // Expose pagination header
+              .WithExposedHeaders("X-Total-Count");
     });
 });
 

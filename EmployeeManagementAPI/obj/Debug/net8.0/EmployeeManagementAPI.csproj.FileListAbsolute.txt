@@ -124,6 +124,7 @@ C:\EmployeeManagementAPI\EmployeeManagementAPI\EmployeeManagementAPI\obj\Debug\n
 C:\EmployeeManagementAPI\EmployeeManagementAPI\EmployeeManagementAPI\obj\Debug\net8.0\EmployeeManagementAPI.csproj.CoreCompileInputs.cache
 C:\EmployeeManagementAPI\EmployeeManagementAPI\EmployeeManagementAPI\obj\Debug\net8.0\EmployeeManagementAPI.MvcApplicationPartsAssemblyInfo.cs
 C:\EmployeeManagementAPI\EmployeeManagementAPI\EmployeeManagementAPI\obj\Debug\net8.0\EmployeeManagementAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\EmployeeManagementAPI\EmployeeManagementAPI\EmployeeManagementAPI\obj\Debug\net8.0\EmployeeManagementAPI.sourcelink.json
 C:\EmployeeManagementAPI\EmployeeManagementAPI\EmployeeManagementAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
 C:\EmployeeManagementAPI\EmployeeManagementAPI\EmployeeManagementAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
 C:\EmployeeManagementAPI\EmployeeManagementAPI\EmployeeManagementAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
@@ -132,6 +133,7 @@ C:\EmployeeManagementAPI\EmployeeManagementAPI\EmployeeManagementAPI\obj\Debug\n
 C:\EmployeeManagementAPI\EmployeeManagementAPI\EmployeeManagementAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
 C:\EmployeeManagementAPI\EmployeeManagementAPI\EmployeeManagementAPI\obj\Debug\net8.0\staticwebassets.development.json
 C:\EmployeeManagementAPI\EmployeeManagementAPI\EmployeeManagementAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\EmployeeManagementAPI\EmployeeManagementAPI\EmployeeManagementAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 C:\EmployeeManagementAPI\EmployeeManagementAPI\EmployeeManagementAPI\obj\Debug\net8.0\Employee.6DB1D27B.Up2Date
 C:\EmployeeManagementAPI\EmployeeManagementAPI\EmployeeManagementAPI\obj\Debug\net8.0\EmployeeManagementAPI.dll
 C:\EmployeeManagementAPI\EmployeeManagementAPI\EmployeeManagementAPI\obj\Debug\net8.0\refint\EmployeeManagementAPI.dll

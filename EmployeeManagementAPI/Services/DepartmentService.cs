@@ -17,7 +17,6 @@ namespace EmployeeManagementAPI.Services
         public async Task<IEnumerable<DepartmentDto>> GetDepartmentsAsync()
         {
             return await _context.Departments
-                .Where(d => d.IsActive)
                 .Select(d => new DepartmentDto
                 {
                     Id = d.Id,
